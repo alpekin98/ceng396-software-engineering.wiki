@@ -2,7 +2,9 @@
 
 ## Team Members
 
-Arınç Alp Eren, Kaan Önder, Alparslan Merthan Karadeniz
+* Arınç Alp Eren
+* Kaan Önder
+* Alparslan Merthan Karadeniz
 
 ## Table of Contents
 * Vision Statement
@@ -40,18 +42,18 @@ More easier and reliable tracking attendances of students.
 * Teacher enables the NFC Reader option to let students read ID Cards
 * Read ID Cards will be stored in the system's database and in the phone's memory
 
-## Architecture
- 
-## Backend
+### Architecture
+
+### Backend
 * Java
 * SQL
 
-## Frontend
+### Frontend
 * Eclipse
 
-## Database
+### Database
 * 
 
-## Deployment
+### Deployment
 * Android Studio
 * Eclipse
