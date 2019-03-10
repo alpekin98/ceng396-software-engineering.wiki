@@ -42,7 +42,7 @@ More easier and reliable tracking attendances of students.
 * Teacher enables the NFC Reader option to let students read ID Cards
 * Read ID Cards will be stored in the system's database and in the phone's memory
 
-### Architecture
+## Architecture
 
 ### Backend
 * Java
