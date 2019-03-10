@@ -50,10 +50,7 @@ More easier and reliable tracking attendances of students.
 
 ### Frontend
 * Eclipse
+* Android Studio
 
 ### Database
-* 
-
-### Deployment
-* Android Studio
-* Eclipse
+* MS SQL
