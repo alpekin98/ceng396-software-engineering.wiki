@@ -19,7 +19,9 @@ More easier and reliable tracking attendances of students.
 * The most important feauture of Better Attendance project is taking attendance with digitized system instead of pen and paper.
   * Reading the NFC Chips located in the Student's ID Cards
   * Attended students will be stored in a database and can be tracked offline
-*
+* Teachers can add their schedules to the system and can edit them
+* Teachers can see student's attendance progress so they can easily figure out which students didn't attend enough
+
 ## Domain Analysis
 
 ## UI Sketches
