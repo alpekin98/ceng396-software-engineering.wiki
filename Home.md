@@ -29,13 +29,11 @@ More easier and reliable tracking attendances of students.
 ## UI Sketches
 
 ## Key Use Cases
-### First Time Logging In / Creating The Account
-* Teacher signs up
+### First Time Logging In
+* Teacher logs in (Accounts will be provided by university itself).
 * Teacher chooses which classes she/he giving 
 * Teacher enters copy of his/her own schedule to application
-* Teacher enters University email address
-* Activation email will be sent to the teachers email address
-* Teacher uses the link to activate his/her account and application is ready to use
+* Teacher saves the changes.
 ### Daily Usage
 * Teacher logs in
 * Application decides the lecture according to the teacher's schedule and current time
