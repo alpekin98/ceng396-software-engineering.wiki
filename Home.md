@@ -13,22 +13,43 @@ Arınç Alp Eren, Kaan Önder, Alparslan Merthan Karadeniz
 * Architecture
 
 ## Vision Statement
+More easier and reliable tracking attendances of students.
 
 ## Feature List
-
+* The most important feauture of Better Attendance project is taking attendance with digitized system instead of pen and paper.
+  * Reading the NFC Chips located in the Student's ID Cards
+  * Attended students will be stored in a database and can be tracked offline
+*
 ## Domain Analysis
 
 ## UI Sketches
 
 ## Key Use Cases
+### First Time Logging In / Creating The Account
+* Teacher signs up
+* Teacher chooses which classes she/he giving 
+* Teacher enters copy of his/her own schedule to application
+* Teacher enters University email address
+* Activation email will be sent to the teachers email address
+* Teacher uses the link to activate his/her account and application is ready to use
+### Daily Usage
+* Teacher logs in
+* Application decides the lecture according to the teacher's schedule and current time
+* Teacher enables the NFC Reader option to let students read ID Cards
+* Read ID Cards will be stored in the system's database and in the phone's memory
 
 ## Architecture
-
+ 
 ## Backend
 * Java
+* SQL
+
 ## Frontend
 * Eclipse
+
 ## Database
+* 
 
 ## Deployment
 * Android Studio
+* Eclipse
