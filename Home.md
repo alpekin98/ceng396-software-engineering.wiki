@@ -43,7 +43,7 @@ More easier and reliable tracking attendances of students.
 * Read ID Cards will be stored in the system's database and in the phone's memory
 
 ## Architecture
-
+We are planning to create an Android application due to our lack of time. We will be using Android Studio to create this app. In addition, for coding part we will use NFC-related libraries because our application is going to use NFC feature to read NFC chips. 
 ### Backend
 * Java
 * SQL
