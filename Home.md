@@ -43,31 +43,8 @@ More easier and reliable tracking attendances of students.
 * Read ID Cards will be stored in the system's database and in the phone's memory
 
 ## Architecture
-We are planning to create an Android application due to our lack of time. We will be using Android Studio to create this app. In addition, for coding part we will use NFC-related libraries because our application is going to use NFC feature to read NFC chips. 
-<uses-permission android:name="android.permission.NFC" />
-<uses-feature android:name="android.hardware.nfc" /
-package com.ssaurel.nfcreader.record;
-package com.ssaurel.nfcreader.record;
+We are planning to create an Android application due to our lack of time. We will be using Android Studio to create this app. In addition, for coding part we will use NFC-related libraries (Ssaurel NFCReader package) because our application is going to use NFC feature to read NFC chips. 
 
-import android.app.Activity;
-import android.net.Uri;
-import android.nfc.NdefRecord;
-import android.text.util.Linkify;
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.TextView;
-
-import com.google.common.base.Preconditions;
-import com.google.common.collect.BiMap;
-import com.google.common.collect.ImmutableBiMap;
-import com.google.common.primitives.Bytes;
-import com.ssaurel.nfcreader.R;
-import com.ssaurel.nfcreader.model.History;
-import com.ssaurel.nfcreader.utils.NFCReaderApp;
-
-import java.nio.charset.Charset;
-import java.util.Arrays;
 ### Backend
 * Java
 * SQL
