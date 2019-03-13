@@ -7,7 +7,7 @@
 * Alparslan Merthan Karadeniz
 
 ## Table of Contents
-* Vision Statement
+* [Vision Statement](Vision Statement)
 * Feature List
 * Domain Analysis
 * UI Sketches
