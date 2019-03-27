@@ -27,7 +27,7 @@ More easier and reliable tracking attendances of students. Also teacher's can ac
 Better Attendance application is designed to make the attendance part easier and more accurate for teachers, students and also university. Our goal is to reduce the fake signings and the time wasted during attendances.
 
 ## UI Sketches
-![UI Sketch](https://github.com/alpekin98/ceng396-software-engineering/blob/master/UI_Sketches.jpg?raw=true)
+
 ## Key Use Cases
 * Teacher logs in (Accounts and schedules will be provided by university itself).
 * Application decides the lecture according to the teacher's schedule and current time.
