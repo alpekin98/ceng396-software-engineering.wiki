@@ -34,3 +34,22 @@ Better Attendance application is designed to make the attendance part easier and
 * Teacher enables the NFC option to let students read ID Cards.
 * Read ID Cards will be stored in the system's database and in the phone's memory.
 * Optional, if teacher wants to access list of attended students, they can use the "Attendance List" feature.
+
+## Architecture
+We are planning to create an Android application due to our lack of time. We will be using Android Studio to create this app. In addition, for coding part we will use NFC-related libraries (Ssaurel NFCReader package) because our application is going to use NFC feature to read NFC chips. 
+
+### Backend
+* Java
+* XML
+* SQLite
+
+### Frontend
+* Android Studio
+* DB Browser for SQLite
+
+### Database
+* SQLite
+
+### Frameworks
+* SQLiteDatabase package for Android Studio
+* NFC package (NdefMessage, NdefRecord, ...) for Android Studio
