@@ -29,13 +29,8 @@ Better Attendance application is designed to make the attendance part easier and
 ## UI Sketches
 ![UI Sketch](https://github.com/alpekin98/ceng396-software-engineering/blob/master/UI_Sketch.jpg?raw=true)
 ## Key Use Cases
-### First Time Logging In
-* Teacher logs in (Accounts will be provided by university itself).
-* Teacher chooses which classes she/he giving 
-* Teacher enters copy of his/her own schedule to application
-* Teacher saves the changes.
-### Daily Usage
-* Teacher logs in
-* Application decides the lecture according to the teacher's schedule and current time
-* Teacher enables the NFC Reader option to let students read ID Cards
-* Read ID Cards will be stored in the system's database and in the phone's memory
+* Teacher logs in (Accounts and schedules will be provided by university itself).
+* Application decides the lecture according to the teacher's schedule and current time.
+* Teacher enables the NFC option to let students read ID Cards.
+* Read ID Cards will be stored in the system's database and in the phone's memory.
+* Optional, if teacher wants to access list of attended students, they can use the "Attendance List" feature.
