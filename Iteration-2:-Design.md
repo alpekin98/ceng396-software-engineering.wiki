@@ -36,7 +36,7 @@ Better Attendance application is designed to make the attendance part easier and
 * Optional, if teacher wants to access list of attended students, they can use the "Attendance List" feature.
 
 ## Architecture
-We are planning to create an Android application due to our lack of time. We will be using Android Studio to create this app. In addition, for coding part we will use NFC-related libraries (Ssaurel NFCReader package) because our application is going to use NFC feature to read NFC chips. 
+We are planning to create an Android application due to our lack of time. We will be using Android Studio to create this app. In addition, for coding part we will use NFC-related libraries such as NdefMessage, NdefRecord, NdefFormattable, NfcAdapter and Ndef, because our application is going to use NFC feature to read NFC chips. Also for the database part, we will be using helper library that is SQLiteDatabase. 
 
 ### Backend
 * Java
