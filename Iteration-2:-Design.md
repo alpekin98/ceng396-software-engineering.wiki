@@ -52,4 +52,4 @@ We are planning to create an Android application due to our lack of time. We wil
 
 ### Frameworks
 * SQLiteDatabase package for Android Studio
-* NFC package (NdefMessage, NdefRecord, ...) for Android Studio
+* NFC package for Android Studio
