@@ -11,6 +11,7 @@
 * Feature List
 * Domain Analysis
 * UI Sketches
+* UML Use Case Diagram
 * Key Use Cases
 
 ## Vision Statement
@@ -30,6 +31,9 @@ Better Attendance application is designed to make the attendance part easier and
 
 ## UI Sketches
 ![UI_Sketch_Iteration_2](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/UI_Sketches%20.jpg)
+
+## UML Use Case Diagram
+![UML Use-Case Diagram](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/UML_Use_Case_Diagram.png)
 
 ## Key Use Cases
 ### For Students;
