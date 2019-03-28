@@ -17,7 +17,7 @@
 More easier and reliable tracking attendances of students. Also teacher's can access their schedules and students that attended to their lectures.
 
 ## Features List
-###Users will have the following features;
+### Users will have the following features;
 * Teachers can log in (Accounts and schedules will be provided by university itself).
 * Teachers can use the "Take Attendance" feature when they enable NFC option. 
 * Teachers may store info of the attended students at their local database which is created by the application.
