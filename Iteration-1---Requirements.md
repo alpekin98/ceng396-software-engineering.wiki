@@ -8,7 +8,7 @@
 
 ## Table of Contents
 * [Vision Statement](#visionstatement)
-* [Feature List](#featurelist)
+* [Features List](#featureslist)
 * [Domain Analysis](#domainanalysis)
 * [UI Sketches](#uisketches)
 * [Key Use Cases](#keyusecases)
