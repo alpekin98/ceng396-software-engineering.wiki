@@ -34,7 +34,7 @@ Better Attendance application is designed to make the attendance part easier and
 ## Key Use Cases
 ### For Students;
 * Students come to the class.
-* Students take the ID card and read their cards to the application by using the NFC feature.
+* Students take the ID card and read their cards to the application by using the teacher's mobile phone.
 * If the students see their names on the application , attendance's done.
 ### For Teachers;
 * Teachers come to the class.
