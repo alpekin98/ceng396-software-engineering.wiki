@@ -12,6 +12,7 @@
 * [Domain Analysis](#domainanalysis)
 * [UI Sketches](#uisketches)
 * [UML Use Case Diagram](#umlusecasediagram)
+* [UML Class Diagram](#umlclassdiagram)
 * [Key Use Cases](#keyusecases)
 * [Architecture](#architecture)
 
@@ -44,6 +45,11 @@ Better Attendance application is designed to make the attendance part easier and
 
 ## UML Use Case Diagram
 ![UML Use-Case Diagram](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/Untitled_Diagram_3.jpg)
+
+<a name="umlclassdiagram"/>
+
+## UML Class Diagram
+![UML Class Diagram](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/Untitled%20Diagram.jpg)
 
 <a name="keyusecases"/>
 
