@@ -7,13 +7,14 @@
 * Alparslan Merthan Karadeniz
 
 ## Table of Contents
-* Vision Statement
-* Feature List
-* Domain Analysis
-* UI Sketches
-* UML Use Case Diagram
-* Key Use Cases
-* Architecture
+* [Vision Statement](#visionstatement)
+* [Features List](#featureslist)
+* [Domain Analysis](#domainanalysis)
+* [UI Sketches](#uisketches)
+* [UML Use Case Diagram](#uisketches)
+* [Key Use Cases](#keyusecases)
+* [Architecture](#architecture)
+
 
 ## Vision Statement
 More easier and reliable tracking attendances of students. Also teacher's can access their schedules and students that attended to their lectures.
