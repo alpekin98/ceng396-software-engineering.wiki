@@ -13,6 +13,7 @@
 * UI Sketches
 * UML Use Case Diagram
 * Key Use Cases
+* Architecture
 
 ## Vision Statement
 More easier and reliable tracking attendances of students. Also teacher's can access their schedules and students that attended to their lectures.
