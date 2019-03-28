@@ -14,6 +14,8 @@
 * Key Use Cases
 * Architecture
 
+<a name="visionstatement"/>
+
 ## Vision Statement
 More easier and reliable tracking attendances of students.
 
