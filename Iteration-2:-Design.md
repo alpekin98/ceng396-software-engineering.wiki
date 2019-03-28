@@ -32,11 +32,17 @@ Better Attendance application is designed to make the attendance part easier and
 ![UI_Sketch_Iteration_2](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/UI_Sketches%20.jpg)
 
 ## Key Use Cases
-* Teacher logs in (Accounts and schedules will be provided by university itself).
-* Application decides the lecture according to the teacher's schedule and current time.
-* Teacher enables the NFC option to let students read ID Cards.
-* Read ID Cards will be stored in the system's database and in the phone's memory.
-* Optional, if teacher wants to access list of attended students, they can use the "Attendance List" feature.
+### For Students;
+* Students come to the class.
+* Students take the ID card and read their cards to the application by using the NFC feature.
+* If the students see their names on the application , attendance's done.
+### For Teachers;
+* Teachers come to the class.
+* Teachers open the "Better Attendance" application.
+* Teachers login to the system and put their mobile phones to the teacher's table.
+* Teachers wait until all of the students in the class read their ID Cards to the application.
+* Teachers can look to the attendance list which is exist on the application.
+* Teachers can also see how many students and who are in the class.
 
 ## Architecture
 We are planning to create an Android application due to our lack of time. We will be using Android Studio to create this app. In addition, for coding part we will use NFC-related libraries such as NdefMessage, NdefRecord, NdefFormattable, NfcAdapter and Ndef, because our application is going to use NFC feature to read NFC chips. Also for the database part, we will be using helper library that is SQLiteDatabase. 
