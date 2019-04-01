@@ -86,5 +86,9 @@ No system is in place but you can download and try  Better Attendance at Google 
 
 ### User interface
 
+![User Interface Sample 1](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/User%20Interface%20Sample%201.jpg)
+
+![User Interface Sample 2](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/User%20Interface%20Sample%202.jpg)
+
 # 4. Glossary
 
