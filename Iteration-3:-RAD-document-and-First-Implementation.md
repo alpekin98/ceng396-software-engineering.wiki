@@ -76,7 +76,11 @@ No system is in place but you can download and try  Better Attendance at Google 
 
 ### Use case model
 
+![UML Use-Case Diagram](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/Untitled_Diagram_3.jpg)
+
 ### Object model
+
+![UML Class Diagram](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/Untitled%20Diagram.jpg)
 
 ### Dynamic model
 
