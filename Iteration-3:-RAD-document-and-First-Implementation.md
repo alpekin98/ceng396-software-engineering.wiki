@@ -1,24 +1,86 @@
-# 1.Introduction
+# 1. Introduction
 
-## 1.1 Purpose of the system
+## i. Purpose of the system
 In this project , our purpose is taking attendance easily by using NFC features on the android mobile phones.
 
-## 1.2 Scope of the system
+## ii. Scope of the system
 Better Attendance is an application that provides better interface and easy utilization for taking attendance for teachers. We will implement a login system to ensure that only teachers can login and use this application for taking attendance.
 
-## 1.3 Objectives and success criteria of the project
+## iii. Objectives and success criteria of the project
 
 
-## 1.4 Definitions, acronyms, and abbreviations
+## iv. Definitions, acronyms, and abbreviations
 * Login
   * Teacher uses for access the system and their accounts.
 * Forgot Password
-  * 
+  * If user forgets the password, they will be redirected to the info page which includes IT and Developer contact informations.
+* Remind Password
+  * If user wants to get an email that includes their passwords, they will enter their email, after that they will get an email.
+* Take Attendance 
+  * This feature will provides an interface that using NFC to take attendance with the help of student ID cards.
+* Teacher Info
+  * In this page users can see their schedules.
+* Attendance List
+  * With this list, user can access the database that include whole attended students.
 
+## v. References
 
+* https://codinginflow.com/tutorials/android/sqlite-recyclerview/part-1-layouts-contract-sqliteopenhelper
+* https://codinginflow.com/tutorials/android/sqlite-recyclerview/part-1-layouts-contract-sqliteopenhelper
+* https://developer.android.com/topic/libraries/support-library/packages.html#v7-recyclerview
+* https://developer.android.com/jetpack/androidx/releases/lifecycle
+* https://developer.android.com/jetpack/androidx/releases/room
 
-## 1.5 References
+## vi. Overview
 
-## 1.6 Overview
+# 2. Current system
 
+No system is in place but you can download and try  Better Attendance at Google Play Store (5$). 
+
+# 3. Proposed system
+## i. Overview 
+* This section provides a functional overview of the system. This will again be properly be divided into two parts
+
+## ii. Functional requirements
+* Users accounts will be provided by developers.
+* Users must be logged in to access their account.
+* Schedules must be assigned by developers.
+* Users must use " Take Attendance " feature for taking attendance.
+* Users may use " Teacher Info " feature for accessing their schedules.
+* Users may use " Attendance List " feature for accessing the students who attended.
+
+## iii. Non Functional requirements
+### Usability
+* There is no usability in our project.
+
+### Reliability
+* We will be testing the project until full launch.
+
+### Performance
+* Accessing the data from database is a bit slow.
+
+### Supportability
+* The application must not be platform dependent, i.e., it should be able to run on any platform supporting Android. 
+
+### Implementation
+* Project will be implemented in Java.
+* All project graphical user interfaces will be created using a Android Studio.
+
+### Interface
+### Packaging
+### Legal
+
+## iv. System Models
+
+### Scenarios
+
+### Use case model
+
+### Object model
+
+### Dynamic model
+
+### User interface
+
+# 4. Glossary
 
