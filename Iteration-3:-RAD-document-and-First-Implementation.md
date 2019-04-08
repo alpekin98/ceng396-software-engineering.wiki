@@ -74,6 +74,7 @@ No system is in place but you can download and try  Better Attendance at Google 
 ## iv. System Models
 
 ### Scenarios
+* We have 2 scenarios. These are Teacher and Student. If the teachers logins the system , they can see their schedules and also take attendance quickly.When the lesson finished , they can also see whether who were in the class today.For the Students , they have just 1 work to do which is reading their ID Cards to the application.
 
 ### Use case model
 
