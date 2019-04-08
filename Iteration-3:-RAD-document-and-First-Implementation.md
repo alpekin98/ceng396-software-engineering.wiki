@@ -67,8 +67,9 @@ No system is in place but you can download and try  Better Attendance at Google 
 * All project graphical user interfaces will be created using a Android Studio.
 
 ### Interface
+* We use XML and Java for the interface
 ### Packaging
-### Legal
+* The packages we use are in Android Studio , and also we use XML , Java and SQL. 
 
 ## iv. System Models
 
