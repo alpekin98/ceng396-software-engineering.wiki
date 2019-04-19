@@ -5,14 +5,19 @@ The target audience is primarily the students and teachers. Our application prov
 
 ## ii. Design Goals
 Our design goals are ;
+
 * Usability
-** Since the end-user will be using the system while performing work, it is essential for the
+
+Since the end-user will be using the system while performing work, it is essential for the
 system to be intuitive and easy to use. For example the user should be able to interact
 with the wearable system using different modalities.
+
 * Not Complex
 If the system is not complex , that is efficient for everyone.
+
 * Appearance of the system
 Appearance is one of the most important thing in design.
+
 * Working Fast
 Our application should run fast. Because `Better Attendance` application  should run fast while taking attendance.
 
