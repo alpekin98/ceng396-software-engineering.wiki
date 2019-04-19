@@ -36,5 +36,7 @@ This document has 5 sections. First one is introduction section which includes p
 # 2.Current software architecture
 
 # 3.Proposed software architecture
+## i. Overview
+This section describes the requirements of the distinct proposed software architecture.
 
 # 4.Subsystem services
