@@ -39,4 +39,24 @@ This document has 5 sections. First one is introduction section which includes p
 ## i. Overview
 This section describes the requirements of the distinct proposed software architecture.
 
+## ii. Subsystem Decomposition
+* Application
+
+The subsystems resulting from the subsystem decomposition are:
+
+* Application
+provides the core functionality of the system
+
+* Network
+provides the communication platform for the other subsystems
+
+* User Interface
+provides a graphical user interface
+
+* Data Storage
+provides a data storage
+
+* Session
+Provides a session for users.
+
 # 4.Subsystem services
