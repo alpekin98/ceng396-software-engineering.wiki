@@ -13,12 +13,15 @@ system to be intuitive and easy to use. For example the user should be able to i
 with the wearable system using different modalities.
 
 * Not Complex
+
 If the system is not complex , that is efficient for everyone.
 
 * Appearance of the system
+
 Appearance is one of the most important thing in design.
 
 * Working Fast
+
 Our application should run fast. Because `Better Attendance` application  should run fast while taking attendance.
 
 ## iii. Definitions, acronyms, and abbreviations
