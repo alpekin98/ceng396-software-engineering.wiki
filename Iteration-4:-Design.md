@@ -82,5 +82,5 @@ considered a low-level issue.Because  in our project , there are not important s
 ## vii. Boundary conditions
 
 One of the main proposals of Boundary Conditions is to descibe how the whole system can
-be started.At First , just database and server mechanism should run because , that is the first thing to do from teachers. And if the teachers can push the Take Attendance Button , NFC should run . If the NFC run before teachers login , it would be a problem for speed of the system.
+be started. At First , just database and server mechanism should run because , that is the first thing to do from teachers. And if the teachers can push the Take Attendance Button , NFC should run . If the NFC run before teachers login , it would be a problem for speed of the system.
 
