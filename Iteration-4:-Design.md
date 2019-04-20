@@ -33,7 +33,6 @@ https://github.com/edogdu/software_engineering_course/wiki/Iteration-4:-Design
 ## v. Overview
 This document has 5 sections. First one is introduction section which includes purpose ,  overview of document and motivation of the project. The second one is design goals. The third one is that abbreviations. The fourth section is our references.
 
-# 2.Current software architecture
 
 # 3.Proposed software architecture
 ## i. Overview
@@ -85,5 +84,3 @@ considered a low-level issue.Because  in our project , there are not important s
 One of the main proposals of Boundary Conditions is to descibe how the whole system can
 be started.At First , just database and server mechanism should run because , that is the first thing to do from teachers. And if the teachers can push the Take Attendance Button , NFC should run . If the NFC run before teachers login , it would be a problem for speed of the system.
 
-
-# 4.Subsystem services
