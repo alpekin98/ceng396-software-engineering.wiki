@@ -29,6 +29,7 @@ Our application should run fast. Because `Better Attendance` application  should
 
 ## iv. References
 https://github.com/edogdu/software_engineering_course/wiki/Iteration-4:-Design
+
 https://en.wikipedia.org/wiki/Software_design_description
 
 https://medium.freecodecamp.org/how-to-write-a-good-software-design-document-66fcf019569c?gi=2deee849bc07
