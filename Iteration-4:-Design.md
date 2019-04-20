@@ -65,6 +65,25 @@ Provides a session for users.
 
 ![](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/upload.PNG)
 
-# iii. Hardware/software mapping
+## iii. Hardware/software mapping
+
+Based on performance considerations and client feedback, our target deployment platform
+consists of a `Better Attendance` with limited resources, mainly works in Android. The software bus of the NFCsystem is completely based on NDEF.To achieve platform independency, Java is used as main programming language, which should
+allow NFC.
+
+## iv. Persistent data management
+
+The persistent data will be stored in the file system.
+
+## v. Access control and security
+
+Due to the demo purpose of the `Better Attendance`project, the Access Control and Security issue is
+considered a low-level issue.Because  in our project , there are not important security issue (at least first).If we have more security , we should make a `lock` mechanism to the NFC cards and no one can access or change the tag of the NFC cards.
+
+## vii. Boundary conditions
+
+One of the main proposals of Boundary Conditions is to descibe how the whole system can
+be started.At First , just database and server mechanism should run because , that is the first thing to do from teachers. And if the teachers can push the Take Attendance Button , NFC should run . If the NFC run before teachers login , it would be a problem for speed of the system.
+
 
 # 4.Subsystem services
