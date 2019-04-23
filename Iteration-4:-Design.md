@@ -37,6 +37,11 @@ https://medium.freecodecamp.org/how-to-write-a-good-software-design-document-66f
 ## v. Overview
 This document has 5 sections. First one is introduction section which includes purpose ,  overview of document and motivation of the project. The second one is design goals. The third one is that abbreviations. The fourth section is our references.
 
+# 2. Current Software Architecture
+
+Taking Attendance is very important for teachers. Sometimes if the students want to pass the class , they should join all the lessons. It is hard to follow whether all of the students are in the class or not. That is one solution that students who join the class , can sign the paper and it is evidence that whether students are in the class or not. But sometimes student cheating about it. They can sign not just for him but also for others.
+
+In our application , students cant cheating like that. Because there is a reading NFC Card. Students can enter the campus only if their ID Cards exist.Also our application ensures that , attendance list saved from application , so teachers dont have to carry the sign papers thanks to our application , Whole system is just in our mobile phones.
 
 # 3.Proposed software architecture
 ## i. Overview
