@@ -93,3 +93,5 @@ considered a low-level issue.Because  in our project , there are not important s
 One of the main proposals of Boundary Conditions is to descibe how the whole system can
 be started. At First , just database and server mechanism should run because , that is the first thing to do from teachers. And if the teachers can push the Take Attendance Button , NFC should run . If the NFC run before teachers login , it would be a problem for speed of the system.
 
+# 4.Subsystem Services
+![](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/subsystem.PNG)
