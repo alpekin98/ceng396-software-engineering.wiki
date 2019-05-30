@@ -81,7 +81,7 @@ allow NFC.
 
 ## iv. Persistent data management
 
-The persistent data will be stored in the file system.
+The persistent data will be stored in the file system. We use SQLite for the data management.
 
 ## v. Access control and security
 
