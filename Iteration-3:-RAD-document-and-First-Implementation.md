@@ -83,7 +83,6 @@ No system is in place but you can download and try  Better Attendance at Google 
 
 ![UML Class Diagram](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/classdiagram.PNG)
 
-### Dynamic model
 
 ### User interface
 
