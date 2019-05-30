@@ -42,12 +42,10 @@ No system is in place but you can download and try  Better Attendance at Google 
 * This section provides a functional overview of the system. This will again be properly be divided into two parts
 
 ## ii. Functional requirements
-* Users accounts will be provided by developers.
-* Users must be logged in to access their account.
-* Schedules must be assigned by developers.
 * Users must use " Take Attendance " feature for taking attendance.
 * Users may use " Teacher Info " feature for accessing their schedules.
 * Users may use " Attendance List " feature for accessing the students who attended.
+* Users can use the "Forgot Password" in order to taking their passwords.
 
 ## iii. Non Functional requirements
 ### Usability
