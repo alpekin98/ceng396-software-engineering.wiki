@@ -7,7 +7,7 @@ In this project , our purpose is taking attendance easily by using NFC features 
 Better Attendance is an application that provides better interface and easy utilization for taking attendance for teachers. We will implement a login system to ensure that only teachers can login and use this application for taking attendance.
 
 ## iii. Objectives and success criteria of the project
-
+Our success criteria is that we are planning to buy our application to the universities and reach money from them.
 
 ## iv. Definitions, acronyms, and abbreviations
 * Login
