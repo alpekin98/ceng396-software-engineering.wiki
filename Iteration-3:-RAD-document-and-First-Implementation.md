@@ -49,23 +49,24 @@ No system is in place but you can download and try  Better Attendance at Google 
 
 ## iii. Non Functional requirements
 ### Usability
-* There is no usability in our project.
+* Teachers must see all informations just push not more than 3 buttons. Usability is good in our application.
 
 ### Reliability
-* We will be testing the project until full launch.
+* Realiability must be in our application. We provide reliability because all of the teachers have their own accounts and no one see or login instead of them.
 
 ### Performance
-* Accessing the data from database is a bit slow.
+* Accessing the data from database must be fast.
 
 ### Supportability
 * The application must not be platform dependent, i.e., it should be able to run on any platform supporting Android. 
 
 ### Implementation
-* Project will be implemented in Java.
+* Project implemented in Java.
 * All project graphical user interfaces will be created using a Android Studio.
 
 ### Interface
 * We use XML and Java for the interface
+
 ### Packaging
 * The packages we use are in Android Studio , and also we use XML , Java and SQL. 
 
