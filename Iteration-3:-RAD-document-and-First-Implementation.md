@@ -35,7 +35,7 @@ Our success criteria is that we are planning to buy our application to the unive
 
 # 2. Current system
 
-No system is in place but you can download and try  Better Attendance at Google Play Store (5$). 
+No system is in place but you can download and try  Better Attendance at Google Play Store 
 
 # 3. Proposed system
 ## i. Overview 
