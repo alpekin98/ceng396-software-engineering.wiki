@@ -64,7 +64,7 @@ After all, click on OK button and application will be installed to your phone.
 * activity_teacher_info.xml
 * attendance_recycler_view.xml
 
-** Kaan Önder **
+**Kaan Önder**
 * ProjectAdapter.java
 * AttendanceList.java
 * MainActivity.java
