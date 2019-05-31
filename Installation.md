@@ -27,17 +27,21 @@ You need to have Android Studio program on your PC to install our application. Y
 Because it’s too long to explain, I will put a link here: https://developer.android.com/studio/install
 After the installation part, you need to launch the program and you will encouter with the window shown at Figure 1.1.
 
- //////////// FOTO /////
+ ![](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/installation%201.png)
+
+Figure 1.1 : Android Studio Launcher
 
 
 Click on “Open an existing Android Studio project” button and select the downloded file ( You need to extract the files from rar file).
-Now whole source code will be opened. Before installation, you need to build the project once. You must click the // FOTO // button to build the project. And then you need to click the // FOTO // button to install application. A window will popup after you clicked the // FOTO // button which is at Figure 1.2.
+Now whole source code will be opened. Before installation, you need to build the project once. You must click the ![](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/installation%202.png) button to build the project. And then you need to click the ![](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/installation%203.png) button to install application. A window will popup after you clicked the ![](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/installation%203.png) button which is at Figure 1.2.
 
-
-///// FOTO //////
+![](https://github.com/alpekin98/ceng396-software-engineering/blob/dev/installation%204.png)
 
 Figure 1.2 : Deployment Target Screen
-!!! YOU MUST PLUG YOUR PHONE TO YOUR PC TO SEE YOUR CONNECTED DEVICES !!!
+
+
+**!!! YOU MUST PLUG YOUR PHONE TO YOUR PC TO SEE YOUR CONNECTED DEVICES !!!**
+
 After all, click on OK button and application will be installed to your phone.
 
 
