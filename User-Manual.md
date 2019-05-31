@@ -5,7 +5,7 @@ Better Attendance Application is created on Android’s 7.0.0 Nougat Version, an
 Better Attendance provides a digital enviroment to track your classes attendance situation. With the help of NFC Feature, students can read their cards to attend the class and their attendance time and informations will be recorded to Better Attendance.
 ## HOW TO USE BETTER ATTEANCE
 
-### **LOGIN PAGE**  
+### **LOGIN PAGE**  ![Login Page](https://github.com/alpekin98/ceng396-software-engineering/commit/c6c50ff625568c159418efe6969c9e934db17d25)
 Login Page is the first page users will encounter. You need to login to your account to take attendance and see your schedule and attendance list.
 Accounts will be provided by the developers or university’s IT workers.
 
